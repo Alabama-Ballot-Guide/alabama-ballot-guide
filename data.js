@@ -625,7 +625,7 @@ window.GUIDE = {
                   "h": "End the grocery tax",
                   "d": "Calls eliminating the state grocery tax one of his top priorities from “day one.”",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -633,7 +633,7 @@ window.GUIDE = {
                   "h": "Economy first",
                   "d": "Names the economy as his first priority, including bringing new jobs and industry to Alabama.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -641,7 +641,7 @@ window.GUIDE = {
                   "h": "Post-election audits",
                   "d": "Supports post-election audits.",
                   "s": [
-                    5
+                    4
                   ]
                 },
                 {
@@ -649,7 +649,7 @@ window.GUIDE = {
                   "h": "Parents in control, school choice",
                   "d": "Wants parents “in the driver’s seat” of their children’s education, and says he will defend school choice.",
                   "s": [
-                    3
+                    2
                   ]
                 },
                 {
@@ -657,23 +657,7 @@ window.GUIDE = {
                   "h": "Opposed COVID-19 mandates",
                   "d": "Cites his opposition to COVID-19 mandates and supports “informed consent” and people’s right to choose what’s best for their families.",
                   "s": [
-                    5
-                  ]
-                },
-                {
-                  "topic": "immigration",
-                  "h": "Border enforcement",
-                  "d": "Supports President Trump’s plan to secure the southern border.",
-                  "s": [
-                    1
-                  ]
-                },
-                {
-                  "topic": "safety",
-                  "h": "Law and order, no gun control",
-                  "d": "Says the state should stand strong for law and order, and opposes gun control.",
-                  "s": [
-                    1
+                    4
                   ]
                 },
                 {
@@ -681,15 +665,11 @@ window.GUIDE = {
                   "h": "Supports abortion restrictions",
                   "d": "Lists supporting abortion restrictions among his campaign priorities.",
                   "s": [
-                    4
+                    3
                   ]
                 }
               ],
               "sources": [
-                {
-                  "label": "Wahl campaign: issues",
-                  "url": "https://votejohnwahl.com/issues/"
-                },
                 {
                   "label": "Alabama Daily News: GOP runoff",
                   "url": "https://aldailynews.com/john-wahl-wes-allen-lieutenant-governor-runoff-alabama-republican/"
@@ -1062,7 +1042,7 @@ window.GUIDE = {
                   "h": "Open the books",
                   "d": "Would make state spending more transparent to the public.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -1070,7 +1050,7 @@ window.GUIDE = {
                   "h": "Modernize the office",
                   "d": "Would use her banking experience to “modernize” the office.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -1078,23 +1058,11 @@ window.GUIDE = {
                   "h": "Protect taxpayer dollars",
                   "d": "Says her priorities include protecting taxpayer dollars and more transparency.",
                   "s": [
-                    3
-                  ]
-                },
-                {
-                  "topic": "government",
-                  "h": "Help people find their money",
-                  "d": "Says she will make sure Alabamians know the treasurer’s programs exist and can get to their own money “without a fight.”",
-                  "s": [
-                    1
+                    2
                   ]
                 }
               ],
               "sources": [
-                {
-                  "label": "Houston campaign site",
-                  "url": "https://www.rozforalabama.com/"
-                },
                 {
                   "label": "Alabama Reflector voter guide: Treasurer",
                   "url": "https://alabamareflector.com/voter-guides/contests/alstatetreasurer/"
@@ -1914,19 +1882,11 @@ window.GUIDE = {
               "role": "Birmingham attorney and Midfield municipal judge; grew up on the Gulf Coast",
               "positions": [
                 {
-                  "topic": "government",
-                  "h": "Protect voting rights",
-                  "d": "Urges Alabamians to protect the right to vote following the U.S. Supreme Court’s 2026 ruling in Louisiana v. Callais, which narrowed Voting Rights Act claims.",
-                  "s": [
-                    1
-                  ]
-                },
-                {
                   "topic": "economy",
                   "h": "Jobs and workers",
                   "d": "Says a strong federal job market will provide career stability, and is endorsed by the AFL-CIO.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -1934,8 +1894,8 @@ window.GUIDE = {
                   "h": "Rural health care",
                   "d": "Wants more federal support for rural hospitals and incentives for doctors in underserved areas, and supports Medicaid expansion.",
                   "s": [
-                    2,
-                    4
+                    1,
+                    3
                   ]
                 },
                 {
@@ -1946,7 +1906,7 @@ window.GUIDE = {
                   "h": "Veterans’ health care",
                   "d": "Says veterans’ and rural health care would be a major focus.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -1954,7 +1914,7 @@ window.GUIDE = {
                   "h": "Courts over enforcement",
                   "d": "Wants more money for immigration judges and courts rather than ICE enforcement, and says masked agents violate due-process rights.",
                   "s": [
-                    2
+                    1
                   ]
                 },
                 {
@@ -1962,8 +1922,8 @@ window.GUIDE = {
                   "h": "Cost of living",
                   "d": "Says families are squeezed by rent and mortgages, gas and groceries, and utility and medical bills.",
                   "s": [
-                    3,
-                    5
+                    2,
+                    4
                   ]
                 },
                 {
@@ -1971,15 +1931,11 @@ window.GUIDE = {
                   "h": "A voice for agriculture",
                   "d": "Says Alabama agriculture deserves “a seat at the table” when Washington makes decisions about farms, and opposes the federal plan to expand beef imports.",
                   "s": [
-                    6
+                    5
                   ]
                 }
               ],
               "sources": [
-                {
-                  "label": "Wess campaign: protect the right to vote",
-                  "url": "https://wessforsenate.com/f/everett-wess-calls-on-alabamians-to-protect-the-right-to-vote"
-                },
                 {
                   "label": "WVUA 23: Senate seat spotlight",
                   "url": "https://www.wvua23.com/news/u-s-senate-seat-spotlight-everett-wess-democratic-nominee/article_e4400741-004d-4281-80bb-e7208eda1d04.html"
@@ -2125,29 +2081,11 @@ window.GUIDE = {
                   "role": "Retired Army first sergeant (21 years); associate minister in Daphne",
                   "positions": [
                     {
-                      "topic": "health",
-                      "h": "Expand health coverage",
-                      "d": "Supports Medicaid expansion in Alabama and restoring the larger Affordable Care Act premium tax credits.",
-                      "s": [
-                        1,
-                        2
-                      ]
-                    },
-                    {
-                      "topic": "taxes",
-                      "h": "Lower insurance costs",
-                      "d": "Backs tighter regulation of insurers to bring down costs for coastal homeowners.",
-                      "s": [
-                        1,
-                        2
-                      ]
-                    },
-                    {
                       "topic": "economy",
                       "h": "Raise the minimum wage",
                       "d": "Lists raising the minimum wage among his policy priorities.",
                       "s": [
-                        3
+                        2
                       ]
                     },
                     {
@@ -2155,7 +2093,7 @@ window.GUIDE = {
                       "h": "Ethics rules for Congress",
                       "d": "Highlights a candidate coalition whose pledges include congressional term limits and a ban on stock trading by members of Congress.",
                       "s": [
-                        3
+                        2
                       ]
                     },
                     {
@@ -2163,7 +2101,7 @@ window.GUIDE = {
                       "h": "Immigration reform",
                       "d": "Names immigration reform as a priority and says ICE arrest quotas can lead to people being detained despite having legal authorization to work.",
                       "s": [
-                        4
+                        3
                       ]
                     },
                     {
@@ -2171,15 +2109,11 @@ window.GUIDE = {
                       "h": "Veterans’ voice on defense",
                       "d": "A 21-year Army veteran, says more members of the Armed Services Committee should have military experience.",
                       "s": [
-                        3
+                        2
                       ]
                     }
                   ],
                   "sources": [
-                    {
-                      "label": "Jones campaign: introduction",
-                      "url": "https://clydeforcongress.com/post/clydeintroduction"
-                    },
                     {
                       "label": "Ballotpedia: District 1 election",
                       "url": "https://ballotpedia.org/Alabama%27s_1st_Congressional_District_election,_2026"
